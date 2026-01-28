@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTask Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>DevTask <span>Tracker</span></h1>
+        <p>Gestor de tareas para desarrolladores</p>
+    </header>
+
+    <main class="container">
+        <section class="task-form">
+            <h2>Nueva Tarea</h2>
+            <form id="taskForm">
+                <input type="text" id="title" placeholder="Título de la tarea" required>
+                <input type="text" id="desc" placeholder="Descripción breve">
+                <select id="tech">
+                    <option value="JS">JavaScript</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="Node">Node.js</option>
+                    <option value="Otro">Otro</option>
+                </select>
+                <button type="submit" class="btn-primary">Guardar Tarea</button>
+            </form>
+        </section>
+
+        <section class="task-list-section">
+            <h2>Backlog & Pendientes</h2>
+            <div id="tasksContainer" class="grid-container">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
